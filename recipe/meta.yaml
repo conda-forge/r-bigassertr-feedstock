@@ -3,7 +3,7 @@
 
 package:
   name: r-bigassertr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 434dbf3d9a4d96dcdd2cc13b79c77535b74935d0cec4610a73d86b54a384fa0c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
